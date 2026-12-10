@@ -1,4 +1,6 @@
 BPE is the  data-based tokenization for converting words to token as number so the token could get processed katers
 
+It is founded by Rico Sennrich, Barry Haddow, and Alexandra Birch in 2015 inn paper from "Neural Machine Translation of Rare Words with Subword Units".
 
+It is demonstration with included a pretokenizor with regex python . 
 
