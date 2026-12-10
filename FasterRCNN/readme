@@ -1,0 +1,31 @@
+Faster RCN  -Shaoqing Ren, Kaiming He, Ross Girshick, and Jian Sun  with vg16
+
+
+Although the Fast RCNN solves the Slower problem causing by the RCNN because it is two slow because :
+
+1.  forward the features without R-CNN is slow because it performs a ConvNet forward
+pass for each object proposal, without sharing computation. means  that  image have to completly croped according to the dense layer 
+
+because of the ROI pulling algorithm 
+
+2 . No direct storage to memory 
+
+3. We can back propagation to all the layers 
+
+4. the arch has changed 
+
+
+Arch  of Fast RCNN 
+ 
+Selective search -> Deep Conv -> ROl Pulling Dense layer -> logist -> classificationn | box regression
+
+but selective search is still slow as it uses 2k object proposal so we use object  RPN Region Proposal Network 
+
+--RPN is a convulation network  +  Fast RCNN 
+
+
+
+--  I want to testing the paper in jun 4 , 2015  through VG16 (Transfer learning ) base model and for the dataset in COCA 
+
+
+-- because of lack of GPU(2 GB Vram), i am decreasing the out channel 

@@ -1,0 +1,20 @@
+
+-Deep Residual Learning for Image Recognition
+Kaiming He
+Xiangyu Zhang
+Shaoqing Ren
+Microsoft Research
+Jian Sun
+{kahe, v-xiangz, v-shren, jiansun}@microsoft.com
+
+
+
+It is the demonstartion of Resnet which is also know as shortcut - skip architecture 
+
+- The main  problem it solve is when the network becomes too deep then while back propagation the there is explosion of neurons means the value becomes 0
+or so neglisible which does make changes to the whole network for increasing the test and val accuracy 
+
+- So it was used a Residual Block  which just  store the inputn and later add with result result . which increase the test accuracy around
+  28% relative im-provement on the COCO object detection dataset .
+
+- PS : although the real Resnet was 2015 with 152 layers but mine was is 26 layers because lack of resources 
