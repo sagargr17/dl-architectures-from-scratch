@@ -3,17 +3,17 @@ region proposal and then find the detection and classification
 
 #but yolo does through a one sinngle connvulation layer which gives the processing speed upto 45 second per seconds
 
-#yolo works as it first process through by first it gets resize into 448 x 448 size then it converts the image into
+# yolo works as it first process through by first it gets resize into 448 x 448 size then it converts the image into
 
 S X S grid size each (where S = 7 ) 
-#so the final result is 30 channels and  5 channels -> 1channnel(49 boxes) ,  and another 5 channels 49 boxes and rest 20 probability class 
+#so the final result is 30 channels and  5 channels -> 49 boxes  ,  and another 5 channels 49 boxes and rest 20 probability class 
 and each bounding boxes consist of center and height width , confident ? and then
 # to check which bouding box from the grid cell is actuall predicted we uses the IOU (intersection over union) and how much the box is confident about the class is checked 
 and confidence is calculated using confidence formula  and ,
 
 
-after that to  while in training the weights are  get  updated  accordingly  so that x,y ,w,h will shift accordingly which ,usut 
-increase the IOU of the overall result
-
+after that to  while in training the weights are  get  updated  accordingly  so that x,y ,w,h will shift accordingly which  ,usut 
+increase the IOU of the overall result and later saved model will be used for the prediction
+ 
 
 

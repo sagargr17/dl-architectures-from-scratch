@@ -16,9 +16,6 @@ def pairmaker(corpus):
     idx_to_word = {i: word for i ,word in enumerate(vocab)}
 
 
-    print("vocab list", vocab, len(vocab))
-    
-
     window_size = 5
     pairs = []
 
@@ -51,9 +48,12 @@ class SkipGramDataset():
 class SkipGramModel(torch.nn.Module):
     def __init__(self, vocab_size, embedding_dim):
         super().__init__()
+        
         self.in_embed = torch.nn.Embedding(vocab_size, 32)   # -> O = XE ,  sum(x) = 1 , E = weights 
         self.in_embed = torch.nn.Embedding(vocab_size=32, embedding_dim=embedding_dim)   # -> O = XE ,  sum(x) = 1 , E = weights 
         
+
+
 
         self.connected_layer = torch.nn.Linear(embedding_dim, vocab_size, bias=False) 
         
@@ -124,10 +124,13 @@ if __name__ == "__main__":
     if(desc=="G"):
         corpus = input(str("hi , type  words ?")).split()
         vocab_len, pairs,idx_to_word = pairmaker(corpus=corpus)
+        
+
         dataloader = dataloader(pairs=pairs)
         generalize(dataloader=dataloader,idx_to_word=idx_to_word, vocablen=vocab_len)
     elif desc == "T":
         vocab_len, pairs,idx_to_word = pairmaker(corpus=corpus)# to_tensor = torch.tensor(pairs)
+        print(vocab_len)
         model = SkipGramModel(vocab_size=vocab_len,embedding_dim=16)
         dataloader = dataloader(pairs=pairs)
         result  = train(model,lr=0.01, epoch=50, dataloader=dataloader)

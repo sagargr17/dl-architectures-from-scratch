@@ -2,7 +2,6 @@
 # it is the replication of the NLP for tokenization(words to number) of the words .
 from collections import Counter
 import random
-from tokenizers import Tokenizer
 import regex as re 
 
 
@@ -53,10 +52,9 @@ def max_character_counter(character_list):
 
 
 def encoder (vocab):
-    # here will be generalization code  for the unseed data
+    # here will be encoding code  for the unseed data
     pass
 
-    # return token_to_id, id_to_token
 
 
 def training_BPE(corpus):
@@ -77,11 +75,10 @@ def training_BPE(corpus):
         # print("2",merged_result)
 
     token_to_id = [ {_ : val} for _,val  in enumerate(merged_result) for val in val]
-    print("result>>>>>",token_to_id)
+    id_to_token = [{idx: token for token, idx in token_to_id.items()}]
     
-    # id_to_token = {idx: token for token, idx in token_to_id.items()}
 
-    return merged_result   
+    return merged_result  , id_to_token
     
 if __name__ == "__main__":
     
