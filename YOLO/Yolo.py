@@ -50,7 +50,7 @@ def get_data_sets():
     return train_loader , val_loader
 
 
-# backbone  of the 
+# backbone  of the yolo
 def conv_creator(in_channels,out_channels, kernel_size,stride=1):
     padding = kernel_size // 2
     

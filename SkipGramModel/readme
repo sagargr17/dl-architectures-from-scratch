@@ -1,4 +1,6 @@
 --Skip gram is a classical algorithm used for converting word to vector  in NLP , It was introduced in 2013 .
 
---we used a emding algorithm for the key value pair where it will convert word to vector , then the vector will be use to create a word embeddings—dense numerical vectors that capture word meaning from the surrounding words they appear with
+--we used a emding algorithm for the key value pair where it will convert word to vector , 
+
+then the vector will be use to create a word embeddings—dense numerical vectors that capture word meaning from the surrounding words they appear with
 

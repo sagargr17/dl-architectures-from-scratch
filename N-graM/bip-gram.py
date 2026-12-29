@@ -18,7 +18,7 @@ def encoder (enter_text,c, word_len):
   
     counter_value = 0
     respond = ""
-    print(c)
+    # print(c)
 
     for iter in range(word_len):
         for i in c:
@@ -38,8 +38,6 @@ def encoder (enter_text,c, word_len):
     return   respond
 
 
-
-
 if __name__ == "__main__":
 
     raw_corpus = """A cow is a domestic animal. Cows are one of the most innocent animals who are very harmless. People keep cows at their homes for various benefits. Cows are four-footed and have a large body. It has two horns, two eyes plus two ears and one nose and a mouth. Cows are herbivorous animals. They have a lot of uses to mankind. In fact, farmers and people keep cows at their homes for the same purposes.The most important thing is that cows give us milk. They are an essential source of milk for mankind. The milk given by cows helps us in staying healthy and strong. Milk has a lot of benefits which keeps various illnesses away. Moreover, it also enhances our immune system. The milk also produces a lot of products like butter, cream, curd, cheese and more.
@@ -49,6 +47,10 @@ Even the cow dung is used for many purposes. People use it as a really rich fert
 Cows are considered to be a sacred animal in the Hindu religion. The ardent followers of religion worship this animal like a Goddess. A cow has been honored with the status of a mother in Hinduism. This is why people refer to it as ‘Gau Mata’ which translates to Mother Cow.
 
 """
+
+    with open("/home/icave/Documents/AI/dl-architectures-from-scratch/AttentionMechanism/data/stories.txt", "r", encoding="utf-8") as f:
+     corpus = f.read()
+
     c =  training(raw_corpus)
     
     enter_text = input(str("Enter the text ?"))
@@ -56,14 +58,3 @@ Cows are considered to be a sacred animal in the Hindu religion. The ardent foll
     print("\n")
 
     print("GOVINDA: ",enter_text+result)
-
-
-
-
-    
-    
-
-
-
-
-    
