@@ -9,7 +9,7 @@ Clean, readable implementations of foundational Computer Vision and Natural Lang
 
 | Domain | Architecture | Reference Paper | Key Components Implemented | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Vision** | **LeNet-5** | LeCun et al., 1998 | Convolutional blocks, average pooling, fully connected classifier | Complete |
+| **Vision** | **LeNet-5** | LeCun et al., 1998 | Convolutional blocks, average pooling, fully connected classifier | Future work |
 | **Vision** | **ResNet** | He et al., 2015 | Residual blocks, skip/identity connections, bottleneck layers | Complete |
 | **Vision** | **YOLO** | Redmon et al., 2016 | Grid-based bounding box regression, multi-part detection loss | Complete |
 | **Vision** | **Faster R-CNN** | Ren et al., 2015 | Region Proposal Network (RPN), RoI pooling, two-stage detection head | Complete |
