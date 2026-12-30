@@ -71,10 +71,9 @@ class HeadPointer(torch.nn.Module):
         # print(qi.shape, kj.shape, vj.shape)
 
         score = qi@kj.T / 8      # value of 8 from the Vaswani et al., 2017  squareroot of the dk 
-        # print("SCORE:: ",score)
         
         scalar_weight = torch.softmax(score, dim=0)
-        return scalar_weight
+        return  scalar_weight @ vj
 
         
 class Head(torch.nn.Module):
@@ -92,13 +91,13 @@ class Head(torch.nn.Module):
             heads.append(self.pointer(xi, xj))
 
 
+        print(heads[1].shape)
 
-        # head_sum = [i for i in embeded_vector]
-        print(heads)
+        concatinate = torch.cat(heads)
 
+        print(concatinate.shape)
+    
 
-        # print("Head Sum:::",head_sum)
-        # return head_sum
 
               
 if __name__ == "__main__":
@@ -110,13 +109,9 @@ if __name__ == "__main__":
     
     embeded_vector = Embeder(input_ids_tensored)
     
-    
-    
-
-
     head = Head(embeded_vector=embeded_vector.embedding_vector.weight)
     heads = head()
-    # print(heads)
+    
     
     
     
